@@ -1,5 +1,5 @@
 // Url API //
-const baseUrl = "https://sophie-bluel-portfolio.onrender.com";
+const baseUrl = "https://sophiebluel-portfolio.onrender.com";
 
 
 //Navbar//
