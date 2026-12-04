@@ -22,7 +22,7 @@
     "jsonwebtoken": "^9.0.3",
     "mongoose": "^8.24.7",
     "multer": "^2.5.0",
-    "sequelize": "^3.30.0",
+    "sequelize": "^6.37.8",
     "sqlite3": "^6.0.1",
     "streamifier": "^0.1.1",
     "swagger-ui-express": "^4.3.0",
